@@ -115,8 +115,6 @@ show vlan brief
 **Limitations:**
 This lab uses a simulated network without inter-VLAN routing. VLAN membership was verified using switch configuration output. Cross-network ping failures alone do not establish comprehensive network security.
 
-**Next Lab:**
-Lab 03 — Controlled Inter-VLAN Access Using ACLs.
 ### Lab 03 — Controlled Inter-VLAN Access Using ACLs
 
 **Status:** Completed — December 2026
