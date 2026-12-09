@@ -117,3 +117,50 @@ This lab uses a simulated network without inter-VLAN routing. VLAN membership wa
 
 **Next Lab:**
 Lab 03 — Controlled Inter-VLAN Access Using ACLs.
+### Lab 03 — Controlled Inter-VLAN Access Using ACLs
+
+**Status:** Completed — December 2026
+
+**Video Tutorial:** [Watch Lab 03 on YouTube](https://youtu.be/uhf_fUHODt4)
+
+**Objective:**
+Evaluate selective network access controls in a simulated
+small manufacturing environment using extended IPv4 ACLs.
+
+**Simulation Environment:**
+- Cisco Packet Tracer
+- Cisco 2911 Router
+- Cisco 2960 Switch
+- Three departmental VLANs
+- Router-on-a-stick configuration
+- Extended ACL 100
+
+**Network Configuration:**
+
+| Department | VLAN | Switch Port | IP Address |
+|---|---|---|---|
+| Office | 10 | Fa0/1 | 192.168.10.10 |
+| Admin | 20 | Fa0/2 | 192.168.20.20 |
+| Production | 30 | Fa0/3 | 192.168.30.30 |
+
+**Experimental Results:**
+
+| Communication Path | Before ACL | After ACL |
+|---|---|---|
+| Office to Production | Allowed | Blocked |
+| Office to Admin | Allowed | Allowed |
+| Admin to Production | Allowed | Allowed |
+
+**Research Findings:**
+Selective access controls restricted the tested
+Office-to-Production communication while preserving
+the tested legitimate communication paths.
+
+**Limitations:**
+The experiment uses a simulated network and primarily
+validates ICMP connectivity. The ACL is stateless.
+Results do not establish comprehensive protection
+against real-world industrial cyberattacks.
+
+**Next Lab:** Lab 04 — Network Traffic Monitoring
+and Security Event Analysis.
