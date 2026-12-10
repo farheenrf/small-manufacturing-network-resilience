@@ -1,6 +1,6 @@
 # Small Manufacturing Network Resilience
 
-[![DOI](https://zenodo.org/badge/github/1439246797.svg)](https://doi.org/10.5281/zenodo.24738396)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25066258.svg)](https://doi.org/10.5281/zenodo.25066258)
 
 ## About This Project
 This is an independent research project focused on developing and evaluating cost-effective network segmentation and cybersecurity resilience approaches for small U.S. manufacturing businesses.
